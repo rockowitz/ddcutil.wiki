@@ -1,1 +1,1 @@
-For ddctool documentation, see [www.ddctool.com](www.ddctool.com)
+For ddctool documentation, see [www.ddctool.com](http://www.ddctool.com)
