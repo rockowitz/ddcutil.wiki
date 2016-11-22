@@ -1,1 +1,1 @@
-For ddctool documentation, see [www.ddctool.com](http://www.ddctool.com)
+For ddcutil documentation, see [www.ddcutil.com](http://www.ddcutil.com)
