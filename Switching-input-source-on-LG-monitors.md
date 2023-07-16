@@ -1,1 +1,1 @@
-This page is a continuation of the extensive discussion on [issue #100, LG29UM69G fails switching input](https://github.com/rockowitz/ddcutil/issues/100).
+This page summarizes what has been learned about switching input on recent LG monitors.  
