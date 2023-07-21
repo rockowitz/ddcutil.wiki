@@ -1,6 +1,6 @@
 This page summarizes what has been learned about switching input on recent LG monitors. These recent monitors no longer support channel switching via the standard setvcp methods.
 
-Some of these monitors might support an alternative and non-standard channel to switch the input, namely the service/factory/manufacturer sidechannel "DDC2AB" (0x50 instead of 0x51). This was discovered by [@shinyquagsire23](https://github.com/shinyquagsire23). Newer versions of ddcutil have the `--ic2-source-addr` option to make use of this sidechannel.
+Some of these monitors might support an alternative and non-standard channel to switch the input, namely the service/factory/manufacturer sidechannel "DDC2AB" (0x50 instead of 0x51). This was discovered by [@shinyquagsire23](https://github.com/shinyquagsire23). Newer versions of ddcutil have the `--i2c-source-addr` option to make use of this sidechannel.
 
 An example usage is: `ddcutil -d 1 setvcp xF4 x0090 --i2c-source-addr=x50 --noverify`
 The `--noverify` seems required because the setvcp command on these channels do not report back if the channel switch succeeded.
