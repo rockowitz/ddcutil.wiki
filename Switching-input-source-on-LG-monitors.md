@@ -6,7 +6,7 @@ An example usage is: `ddcutil -d 1 setvcp xF4 x0090 --i2c-source-addr=x50 --nove
 The `--noverify` seems required because the setvcp command on these channels do not report back if the channel switch succeeded.
 
 ## Theoretically supported
-The following monitors are potentially supported with this side channel, but require verification: GP850, QP750, GP950, WP950C, QP88D, UL550/500, GP750, 28MQ780, UP850, GP950, UN880, GQ850, UQ85R, WQ75C, WQ60C, WQ95C, UP600, UQ85R again
+The following monitors are potentially supported with this side channel based on information from the firmware, but require verification: GP850, QP750, GP950, WP950C, QP88D, UL550/500, GP750, 28MQ780, UP850, GP950, UN880, GQ850, UQ85R, WQ75C, WQ60C, WQ95C, UP600, UQ85R again
 
 Explicitly unsupported monitors (according to LG itself): GP850, UQ750, GQ900
 
