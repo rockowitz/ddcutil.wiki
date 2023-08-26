@@ -41,6 +41,7 @@ Sources:
 
 * 27UN850-W, confirmed by [@pmfournier](https://github.com/pmfournier)
 * 32QN650-B, confirmed by [@agspoon](https://github.com/agspoon)
+* 34WN750-B, confirmed by [@permezel](https://github.com/permezel)
   * x0090 = HDMI1
   * x0091 = HDMI2
   * x00d0 = DP1
@@ -54,4 +55,3 @@ Sources:
 * 34WN80C-B, confirmed by [@nicklan](https://github.com/nicklan)
 
 * 43UN700-B, [@benjamingwynn](https://github.com/benjamingwynn) was not able to confirm 
-
