@@ -40,17 +40,24 @@ Sources:
 ## Test results 
 
 * 27UN850-W, confirmed by [@pmfournier](https://github.com/pmfournier)
+
+* 29UM69G, confirmed by [@jonpas](https://github.com/jonpas)
+  * x90 = HDMI (no HDMI2 on this model)
+  * xC0 = Display Port (no DP2 on this model)
+  * xE0 = USB-C
+
 * 32QN650-B, confirmed by [@agspoon](https://github.com/agspoon)
-* 34WN750-B, confirmed by [@permezel](https://github.com/permezel)
-  * x0090 = HDMI1
-  * x0091 = HDMI2
-  * x00d0 = DP1
 
 * 32UD99-W, confirmed by [@andrewgodman](https://github.com/andrewgodman)
   * x0090 = HDMI1
   * x0091 = HDMI2
   * xE0 = Display Port (there's no DP2 on this model)
   * xC0 = USB-C
+
+* 34WN750-B, confirmed by [@permezel](https://github.com/permezel)
+  * x0090 = HDMI1
+  * x0091 = HDMI2
+  * x00d0 = DP1
 
 * 34WN80C-B, confirmed by [@nicklan](https://github.com/nicklan)
 
