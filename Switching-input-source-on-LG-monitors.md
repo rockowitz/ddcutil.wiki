@@ -39,6 +39,10 @@ Sources:
 
 ## Test results 
 
+* 27BN88Q-B, confirmed by [@bansheerubber](https://github.com/bansheerubber)
+  * x90 = HDMI 1
+  * xD0 = DisplayPort
+
 * 27UN850-W, confirmed by [@pmfournier](https://github.com/pmfournier)
 
 * 27UP850-W, confirmed by [@Prototyped](https://github.com/Prototyped)
