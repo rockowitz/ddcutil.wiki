@@ -41,6 +41,12 @@ Sources:
 
 * 27UN850-W, confirmed by [@pmfournier](https://github.com/pmfournier)
 
+* 27UP850-W, confirmed by [@Prototyped](https://github.com/Prototyped)
+  * x90 = HDMI 1
+  * x91 = HDMI 2
+  * xD0 = DisplayPort
+  * xD1 = USB Type C (DisplayPort alt-mode)
+
 * 29UM69G, confirmed by [@jonpas](https://github.com/jonpas)
   * x90 = HDMI (no HDMI2 on this model)
   * xC0 = Display Port (no DP2 on this model)
