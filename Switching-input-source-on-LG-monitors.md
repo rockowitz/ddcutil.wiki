@@ -26,10 +26,10 @@ Side channel PBP values:
 
 Side channel input switch values:
 * MONITOR_AUTO = 0x0
-* MONITOR_DP1 = 0xd0
-* MONITOR_DP2 = 0xd1
-* MONITOR_DP3 = 0xd2
-* MONITOR_USB_C = 0xd2
+* MONITOR_DP1 = 0xD0
+* MONITOR_DP2 = 0xD1
+* MONITOR_DP3 = 0xD2
+* MONITOR_USB_C = 0xD2
 * MONITOR_HDMI1 = 0x90
 * MONITOR_HDMI2 = 0x91
 
@@ -49,15 +49,15 @@ Sources:
 * 32QN650-B, confirmed by [@agspoon](https://github.com/agspoon)
 
 * 32UD99-W, confirmed by [@andrewgodman](https://github.com/andrewgodman)
-  * x0090 = HDMI1
-  * x0091 = HDMI2
+  * x90 = HDMI1
+  * x91 = HDMI2
   * xE0 = Display Port (there's no DP2 on this model)
   * xC0 = USB-C
 
 * 34WN750-B, confirmed by [@permezel](https://github.com/permezel)
-  * x0090 = HDMI1
-  * x0091 = HDMI2
-  * x00d0 = DP1
+  * x90 = HDMI1
+  * x91 = HDMI2
+  * xd0 = DP1
 
 * 34WN80C-B, confirmed by [@nicklan](https://github.com/nicklan)
 
