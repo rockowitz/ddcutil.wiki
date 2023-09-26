@@ -10,3 +10,9 @@ ddcutil didn't recognize my second display, which was the second/last display in
 
 The solution turned out to be a setting in the OSD menu of the Dell U2723QE. 'Display' -> 'Multi-Monitor Sync' was turned on. Once it was turned off, everything worked correctly.
 
+# Samsung
+
+## Samsung CRG9, G9 and G9 Neo
+
+Do not implement DDC/CI on DisplayPort inputs, only on HDMI.  See webpage [Notes on Specific Monitors](http://www.ddcutil.com/monitor_notes/#samsung-lc49g95t-odyssey-g9) and this [reddit post](https://www.reddit.com/r/ultrawidemasterrace/comments/za2e2e/owners_of_a_samsung_odyssey_ultrawides_unite_we/).
+
