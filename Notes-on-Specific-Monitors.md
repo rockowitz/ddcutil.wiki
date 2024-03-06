@@ -12,6 +12,10 @@ The solution turned out to be a setting in the OSD menu of the Dell U2723QE. 'Di
 
 # Samsung
 
+## Samsung Odyssey G7
+
+Monitor supports DDC via HDMI and both DisplayPorts. Unfortunately, the protocol doesn't allow you to properly switch between DP1 and DP2  - probably due to custom PIP mechanisms.
+
 ## Samsung CRG9, G9 and G9 Neo
 
 Do not implement DDC/CI on DisplayPort inputs, only on HDMI.  See webpage [Notes on Specific Monitors](http://www.ddcutil.com/monitor_notes/#samsung-lc49g95t-odyssey-g9) and this [reddit post](https://www.reddit.com/r/ultrawidemasterrace/comments/za2e2e/owners_of_a_samsung_odyssey_ultrawides_unite_we/).
