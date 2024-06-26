@@ -4,6 +4,8 @@ This page a location where **ddcutil** community members can consolidate what ha
 
 # [[Asus]]
 
+# [[Benq]]
+
 # Dell
 
 ## Dell 2209WAf with i915
