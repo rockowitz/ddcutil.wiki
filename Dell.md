@@ -1,3 +1,23 @@
+
+## Dell 2209WAf with i915
+
+As reported by Maciej Wojcik: 
+
+When used together with an Intel GPU, the source code of `i915` module needs to be modified to reduce the speed of I2C from 100 kHz to 50 kHz.
+
+It is of course highly impractical to build own kernel for this purpose, but the communication fails with the default speed.
+
+For details: see https://github.com/rockowitz/ddcutil/issues/424
+
+
+## Dell U2723QE
+
+As reported by user @rnwst: 
+
+ddcutil didn't recognize my second display, which was the second/last display in a USB-C MST setup. The first display is a Dell U2723QE. This was despite my user having read-write permissions for all i2c devices, and the i2c-dev kernel module being loaded.
+
+The solution turned out to be a setting in the OSD menu of the Dell U2723QE. 'Display' -> 'Multi-Monitor Sync' was turned on. Once it was turned off, everything worked correctly.
+
 <a name="dell_aw3401dw"></a>
 ### Dell AW3418DW
 
