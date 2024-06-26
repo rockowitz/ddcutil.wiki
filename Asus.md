@@ -5,12 +5,14 @@ The capabilities string is malformed.
 ### Asus PG329Q
 
 VCP version 2.2
+Manufacture year: 2020
 
 The EDID contains neither an ASCII nor a binary serial number.
 
 ### Asus ROG PG279Q
 
-VCP version:  2.2   
+VCP version:  2.2
+Manufacture year: 2017, 2018
 
 Does not support VCP codes x0B and X0C. 
 
@@ -24,9 +26,6 @@ The output of the ***capabilities*** command does appear to accurately report wh
 ### Asus VE247
 
 VCP version:  2.0   
-Controller Manufacturer:   RealTek  
-Controller Model: mh=x00, ml=x24, sh=x82     
-Firmware version: 2.0   
 Maufacture year:  2010
 
 Responds to unknown VCP codes using the DDC NULL message instead of setting the ***Unsupported VCP code*** bit in the GETVCP response.
