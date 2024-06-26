@@ -1,1 +1,1 @@
-Welcome to the ddcutil wiki!
+[[Notes-on-Specific-Monitors]]
