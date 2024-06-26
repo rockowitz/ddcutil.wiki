@@ -2,6 +2,17 @@ This page a location where **ddcutil** community members can consolidate what ha
 
 # Dell
 
+## Dell 2209WAf with i915
+
+As reported by Maciej Wojcik: 
+
+When used together with an Intel GPU, the source code of `i915` module needs to be modified to reduce the speed of I2C from 100 kHz to 50 kHz.
+
+It is of course highly impractical to build own kernel for this purpose, but the communication fails with the default speed.
+
+For details: see https://github.com/rockowitz/ddcutil/issues/424
+
+
 ## Dell U2723QE
 
 As reported by user @rnwst: 
