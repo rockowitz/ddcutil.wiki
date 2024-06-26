@@ -10,14 +10,6 @@ It is of course highly impractical to build own kernel for this purpose, but the
 For details: see https://github.com/rockowitz/ddcutil/issues/424
 
 
-## Dell U2723QE
-
-As reported by user @rnwst: 
-
-ddcutil didn't recognize my second display, which was the second/last display in a USB-C MST setup. The first display is a Dell U2723QE. This was despite my user having read-write permissions for all i2c devices, and the i2c-dev kernel module being loaded.
-
-The solution turned out to be a setting in the OSD menu of the Dell U2723QE. 'Display' -> 'Multi-Monitor Sync' was turned on. Once it was turned off, everything worked correctly.
-
 <a name="dell_aw3401dw"></a>
 ### Dell AW3418DW
 
@@ -96,6 +88,16 @@ Responds to VCP feature xc0 (Display Usage Time), but returns 0.
 Color temperature:  
   color temp increment (feature 0B):  unsupported  
   color temp request (feature 0C):    unsupported  
+
+
+## Dell U2723QE
+
+As reported by user @rnwst: 
+
+ddcutil didn't recognize my second display, which was the second/last display in a USB-C MST setup. The first display is a Dell U2723QE. This was despite my user having read-write permissions for all i2c devices, and the i2c-dev kernel module being loaded.
+
+The solution turned out to be a setting in the OSD menu of the Dell U2723QE. 'Display' -> 'Multi-Monitor Sync' was turned on. Once it was turned off, everything worked correctly.
+
 
 <a name="dell_2407wfp"></a>
 ### Dell 2407wfp
