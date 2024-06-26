@@ -1,6 +1,7 @@
 ### Apple Cinema Display A1082
 
-VCP Version:  2.0  
+VCP Version:  2.0
+Manufacture year: 2005
 
 Has both I2C and USB interfaces. 
 
