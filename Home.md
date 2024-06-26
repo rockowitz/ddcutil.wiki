@@ -1,3 +1,3 @@
-# [[Notes-on-Specific-Monitors]]
+# [[Notes on Specific Monitors]]
 
 # [[Switching input source on LG monitors]]
