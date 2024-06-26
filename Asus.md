@@ -5,19 +5,12 @@ The capabilities string is malformed.
 ### Asus PG329Q
 
 VCP version 2.2
-Controller Manufacturer: Novatek
-Firmware version: 0.36
-Manufacture year: 2020
 
 The EDID contains neither an ASCII nor a binary serial number.
 
 ### Asus ROG PG279Q
 
 VCP version:  2.2   
-Controller Manufacturer:   manufacturer defined controller   
-Controller Model:     
-Firmware version: 5.57, 5.59
-Maufacture year:  2017, 2018
 
 Does not support VCP codes x0B and X0C. 
 
