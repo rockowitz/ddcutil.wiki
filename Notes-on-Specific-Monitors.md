@@ -18,3 +18,9 @@ This page a location where **ddcutil** community members can consolidate what ha
 
 # [[Samsung]]
 
+# [[HP]]
+
+# [[Iiyama]]
+
+# [[Lenovo]]
+
