@@ -16,11 +16,11 @@ This page a location where **ddcutil** community members can consolidate what ha
 
 # [[Hanns]]
 
-# [[Samsung]]
-
 # [[HP]]
 
 # [[Iiyama]]
 
 # [[Lenovo]]
+
+# [[Samsung]]
 
