@@ -8,4 +8,13 @@ This page a location where **ddcutil** community members can consolidate what ha
 
 # [[Dell]]
 
+# [[Eizo]]
+
+# [[Electriq]]
+
+# [[Gateway]]
+
+# [[Hanns]]
+
 # [[Samsung]]
+
