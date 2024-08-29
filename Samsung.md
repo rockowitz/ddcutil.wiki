@@ -2,6 +2,10 @@
 
 # Samsung
 
+## Samsung Odyssey G6
+
+Does not support DDC.
+
 ## Samsung Odyssey G7
 
 Monitor supports DDC via HDMI and both DisplayPorts. Unfortunately, the protocol doesn't allow you to properly switch between DP1 and DP2  - probably due to custom PIP mechanisms.
