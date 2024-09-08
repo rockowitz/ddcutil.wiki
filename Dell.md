@@ -1,5 +1,5 @@
 
-## Dell 2209WAf with i915
+### Dell 2209WAf with i915
 
 As reported by Maciej Wojcik: 
 
