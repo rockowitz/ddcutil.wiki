@@ -56,6 +56,11 @@ Sources:
   * xC0 = Display Port (no DP2 on this model)
   * xE0 = USB-C
 
+* 32GP750-B, confirmed by [@chris-pcguy](https://github.com/chris-pcguy)
+  * x90 = HDMI1
+  * x91 = HDMI2
+  * xd0 = DP1
+
 * 32GP850-B, confirmed by [@erenard](https://github.com/erenard)
   * x90 = HDMI1
   * x91 = HDMI2
