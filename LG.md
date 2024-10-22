@@ -1,4 +1,3 @@
-
 ### LG 22MP48D-P
 
 VCP Version: 2.1  
@@ -13,13 +12,18 @@ EDID model name is generic "LG IPS FULLHD"
 Never sets the Unsupported Feature bit in replying to a GETVCP request for an unsupported feature. 
 Instead retuns a success response with all response bytes = 0. 
 
+### LG 22MP55
+
+ASCII serial number is missing.
 
 ### LG 23EA73
 
 Never sets the Unsupported Feature bit in replying to a GETVCP request for an unsupported feature. 
 Instead retuns a success response with all response bytes = 0. 
 
+### LG 27GN7
 
+ASCII serial number is missing.
 
 ### LG 27MU67
 
