@@ -81,4 +81,10 @@ Sources:
 
 * 34WN80C-B, confirmed by [@nicklan](https://github.com/nicklan)
 
+* 40WP95C-W, confirmed by [@fblaese](https://github.com/fblaese)
+  * x90 = HDMI 1
+  * x91 = HDMI 2
+  * xD0 = DisplayPort
+  * xD1 = USB Type C / Thunderbolt
+
 * 43UN700-B, [@benjamingwynn](https://github.com/benjamingwynn) was not able to confirm 
