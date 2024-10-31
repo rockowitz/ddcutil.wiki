@@ -89,13 +89,13 @@ Color temperature:
   color temp increment (feature 0B):  unsupported  
   color temp request (feature 0C):    unsupported  
 
-## Dell U2711
+### Dell U2711
 
 DDC is only reliable through DisplayPort.
 
 Justification: I have tried HDMI-DVI passive adapter, DisplayPort-DVI passive adapter and direct HDMI-HDMI connection. Both adapters are not able to communicate over DDC. HDMI-HDMI is sometimes able to retrieve the brightness but rarely. The conclusion that the display is at fault comes from the fact that the same adapters, connectors and the PC work with other displays offering DDC, just not with U2711. The issue experienced on Intel integrated GPU Iris Pro Graphics 580 (SKL GT4), but it is most likely GPU independent.
 
-## Dell U2723QE
+### Dell U2723QE
 
 As reported by user @rnwst: 
 
