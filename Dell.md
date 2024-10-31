@@ -1,5 +1,5 @@
 <a name="dell_2209waf"></a>
-### Dell 2209WAf with i915
+### Dell 2209WAf
 
 As reported by user @w8jcik: 
 
@@ -70,7 +70,7 @@ control Picture In Picture/Picture By Picture using undocumented features.
 Does not support DDC.
 
 <a name="dell_u2413"></a>
-### Dell Ultrasharp U2413
+### Dell U2413
 
 VCP version:   2.1  
 Controller Manufacturer:  STMicroelectronics (sl=x0d)  
