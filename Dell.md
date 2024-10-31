@@ -111,22 +111,6 @@ Color temperature:
   color temp increment (feature 0B):  unsupported  
   color temp request (feature 0C):    unsupported  
 
-### Dell U2711
-
-As reported by user @w8jcik:
-
-DDC is only reliable when connected to display's DisplayPort. USB to DisplayPort adapter is also fine.
-
-Justification: I have tried HDMI-DVI passive adapter, DisplayPort-DVI passive adapter and direct HDMI-HDMI connection. Both adapters are not able to communicate over DDC. HDMI-HDMI is sometimes able to retrieve the brightness but rarely. The conclusion that the display is at fault comes from the fact that the same adapters, connectors and the PC work with other displays offering DDC, just not with U2711. The issue experienced on Intel integrated GPU Iris Pro Graphics 580 (SKL GT4), but it is most likely GPU independent.
-
-### Dell U2723QE
-
-As reported by user @rnwst: 
-
-ddcutil didn't recognize my second display, which was the second/last display in a USB-C MST setup. The first display is a Dell U2723QE. This was despite my user having read-write permissions for all i2c devices, and the i2c-dev kernel module being loaded.
-
-The solution turned out to be a setting in the OSD menu of the Dell U2723QE. 'Display' -> 'Multi-Monitor Sync' was turned on. Once it was turned off, everything worked correctly.
-
 <a name="dell_u2518d"></a>
 ### Dell U2518D
 
@@ -144,6 +128,22 @@ However, it is possible to set a lower contrast value in the OSD .
 Unlike the [Dell 2404wfp](http://www.ddcutil.com/monitor_notes#dell_2407wfp) feature x10 (brightness) can be set to any value between 0..100. 
 
 Clean implementation, no I2c retries required.
+
+### Dell U2711
+
+As reported by user @w8jcik:
+
+DDC is only reliable when connected to display's DisplayPort. USB to DisplayPort adapter is also fine.
+
+Justification: I have tried HDMI-DVI passive adapter, DisplayPort-DVI passive adapter and direct HDMI-HDMI connection. Both adapters are not able to communicate over DDC. HDMI-HDMI is sometimes able to retrieve the brightness but rarely. The conclusion that the display is at fault comes from the fact that the same adapters, connectors and the PC work with other displays offering DDC, just not with U2711. The issue experienced on Intel integrated GPU Iris Pro Graphics 580 (SKL GT4), but it is most likely GPU independent.
+
+### Dell U2723QE
+
+As reported by user @rnwst: 
+
+ddcutil didn't recognize my second display, which was the second/last display in a USB-C MST setup. The first display is a Dell U2723QE. This was despite my user having read-write permissions for all i2c devices, and the i2c-dev kernel module being loaded.
+
+The solution turned out to be a setting in the OSD menu of the Dell U2723QE. 'Display' -> 'Multi-Monitor Sync' was turned on. Once it was turned off, everything worked correctly.
 
 <a name="dell_u3011"></a>
 ### Dell U3011
