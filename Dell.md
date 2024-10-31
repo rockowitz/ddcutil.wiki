@@ -1,7 +1,7 @@
 
 ### Dell 2209WAf with i915
 
-As reported by Maciej Wojcik: 
+As reported by user @w8jcik: 
 
 When used together with an Intel GPU, the source code of `i915` module needs to be modified to reduce the speed of I2C from 100 kHz to 50 kHz.
 
@@ -90,6 +90,8 @@ Color temperature:
   color temp request (feature 0C):    unsupported  
 
 ### Dell U2711
+
+As reported by user @w8jcik:
 
 DDC is only reliable when connected to display's DisplayPort. USB <-> DisplayPort is also fine.
 
