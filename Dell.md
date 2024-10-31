@@ -1,3 +1,8 @@
+<a name="dell_u1905p"></a>
+### Dell 1905FP
+
+Does not support DDC.
+
 <a name="dell_2209waf"></a>
 ### Dell 2209WAf
 
@@ -6,6 +11,32 @@ As reported by user @w8jcik:
 When used together with an Intel GPU, the source code of `i915` module needs to be modified to reduce the speed of I2C from 100 kHz to 50 kHz. It is of course highly impractical to build own kernel for this purpose, but the communication fails with the default speed.  
 
 For details: see https://github.com/rockowitz/ddcutil/issues/424
+
+<a name="dell_2407wfp"></a>
+### Dell 2407WFP
+
+VCP version: 2.0  
+Controller Manufacturer:  Genesis  
+Controller Model:  mh=0xff, ml=0xff, sh=0x4a  
+Firmware version: 29.1
+
+Cannot set brightness less than 30. **setvcp** values in the range 0..50 are mapped to the range 30..50
+     
+User eskampie created the following table. 
+
+Requested setvcp value | &nbsp;Observed OSD value
+-----------------------|-------------------
+0  | &nbsp;30
+10  | &nbsp;34
+20  | &nbsp;38
+30 |  &nbsp;42
+40 |  &nbsp;46
+50  | &nbsp;50
+60  | &nbsp;60
+70  | &nbsp; 70
+80 |  &nbsp;80
+90 |  &nbsp;90
+100 |  &nbsp;100
 
 <a name="dell_aw3401dw"></a>
 ### Dell AW3418DW
@@ -63,12 +94,6 @@ Manufacture year: 2021
 Github user Noctivans has posted [extensive notes](https://github.com/rockowitz/ddcutil/issues/268) detailing what he discovered on how to
 control Picture In Picture/Picture By Picture using undocumented features.
 
-
-<a name="dell_u1905p"></a>
-### Dell 1905FP
-
-Does not support DDC.
-
 <a name="dell_u2413"></a>
 ### Dell U2413
 
@@ -102,35 +127,6 @@ ddcutil didn't recognize my second display, which was the second/last display in
 
 The solution turned out to be a setting in the OSD menu of the Dell U2723QE. 'Display' -> 'Multi-Monitor Sync' was turned on. Once it was turned off, everything worked correctly.
 
-
-<a name="dell_2407wfp"></a>
-### Dell 2407wfp
-
-VCP version: 2.0  
-Controller Manufacturer:  Genesis  
-Controller Model:  mh=0xff, ml=0xff, sh=0x4a  
-Firmware version: 29.1
-
-Cannot set brightness less than 30. **setvcp** values in the range 0..50 are mapped to the range 30..50
-     
-User eskampie created the following table. 
-
-Requested setvcp value | &nbsp;Observed OSD value
------------------------|-------------------
-0  | &nbsp;30
-10  | &nbsp;34
-20  | &nbsp;38
-30 |  &nbsp;42
-40 |  &nbsp;46
-50  | &nbsp;50
-60  | &nbsp;60
-70  | &nbsp; 70
-80 |  &nbsp;80
-90 |  &nbsp;90
-100 |  &nbsp;100
-
-<br>
-
 <a name="dell_u2518d"></a>
 ### Dell U2518D
 
@@ -141,7 +137,6 @@ Firmware version:  2.1
 Manufacture year:  2018
 
 Features 0B, 0C are unsupported.
-
 
 Attempting to set feature x12 (contrast) less than 25 results in a value of 25. 
 However, it is possible to set a lower contrast value in the OSD .  
