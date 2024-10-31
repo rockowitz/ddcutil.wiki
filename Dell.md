@@ -1,14 +1,11 @@
-
+<a name="dell_2209waf"></a>
 ### Dell 2209WAf with i915
 
 As reported by user @w8jcik: 
 
-When used together with an Intel GPU, the source code of `i915` module needs to be modified to reduce the speed of I2C from 100 kHz to 50 kHz.
-
-It is of course highly impractical to build own kernel for this purpose, but the communication fails with the default speed.
+When used together with an Intel GPU, the source code of `i915` module needs to be modified to reduce the speed of I2C from 100 kHz to 50 kHz. It is of course highly impractical to build own kernel for this purpose, but the communication fails with the default speed.  
 
 For details: see https://github.com/rockowitz/ddcutil/issues/424
-
 
 <a name="dell_aw3401dw"></a>
 ### Dell AW3418DW
@@ -68,7 +65,7 @@ control Picture In Picture/Picture By Picture using undocumented features.
 
 
 <a name="dell_u1905p"></a>
-### Dell Ultrasharp 1905FP
+### Dell 1905FP
 
 Does not support DDC.
 
@@ -183,7 +180,7 @@ Color temperature:
   calculated color temp = 3000 + (x0c_val * x0b_val) = 3000  + (1 * 2) = 3002 degrees Kelvin
 
 <a name="dell_u3415w"></a>
-### Dell Ultrasharp U3415W
+### Dell U3415W
 
 VCP version: 2.1   
 Controller manufacturer:  Realtek (sl=x09)      
