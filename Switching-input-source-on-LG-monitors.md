@@ -87,4 +87,9 @@ Sources:
   * xD0 = DisplayPort
   * xD1 = USB Type C / Thunderbolt
 
+* 29WN600, confirmed by [@iamSlightlyWind](https://github.com/iamSlightlyWind)
+  * x90 = HDMI 1
+  * x91 = HDMI 2
+  * xD0 = DisplayPort
+
 * 43UN700-B, [@benjamingwynn](https://github.com/benjamingwynn) was not able to confirm 
