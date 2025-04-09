@@ -93,3 +93,11 @@ Sources:
   * xD0 = DisplayPort
 
 * 43UN700-B, [@benjamingwynn](https://github.com/benjamingwynn) was not able to confirm 
+
+* 45GX950A-B, confirmed by [@tyvsmith](https://github.com/tyvsmith)
+  * PBP_NONE = 0x1
+  * PBP_LR_50_50 = 0x5  
+  * x90 = HDMI 1
+  * x91 = HDMI 2
+  * xD0 = DisplayPort
+  * xD1 = USB Type C / Thunderbolt
