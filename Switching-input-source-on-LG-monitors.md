@@ -43,6 +43,12 @@ Sources:
   * x90 = HDMI 1
   * xD0 = DisplayPort
 
+* 27UN850-WY, confirmed by [@ccrxf](https://github.com/ccrxf)
+  * x90 = HDMI 1
+  * x91 = HDMI 2
+  * xD0 = DisplayPort
+  * xD1 = USB-C
+
 * 27UN850-W, confirmed by [@pmfournier](https://github.com/pmfournier)
 
 * 27UP850-W, confirmed by [@Prototyped](https://github.com/Prototyped)
