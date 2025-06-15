@@ -128,6 +128,30 @@ Manufacture year:      2019
 Properly sets the Unsupport VCP Code bit in a GETVCP response.
 
 
+### LG 32BN67U-B
+
+```
+Model: LG HDR 4K
+Product code: 30544  (0x7750)
+Serial number: [present]
+Binary serial number: [present]
+Manufacture year: [present]
+EDID version: 1.4
+VCP version: 2.1
+Controller mfg: RealTek
+Firmware version: 3.6
+Monitor uses invalid feature flag in DDC reply packet to indicate unsupported feature.
+```
+
+Specific model name not present in EDID.
+
+For the "Black Stabilizer" (0xF9) feature, you need to `setvcp` a value normalized to the range 0 to 20 (inclusive). Values outside of that range seem to have no effect (not exhaustively checked, though). If successful, you will `getvcp` the same value multiplied by 5 which is also the value displayed in the monitor's OSD. Example:
+
+```
+$ ddcutil -t setvcp 0xF9 10 && ddcutil -t getvcp VCP F9 
+VCP F9 CNC x00 xff x00 x32
+```
+
 
 ### LG Ultrawide
 
