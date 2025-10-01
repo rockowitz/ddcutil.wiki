@@ -19,13 +19,18 @@ Feature xDF (VCP Version) incorrectly reports that the VCP version is 3.0.
 
 Problems with feature x60 (Input Source):  
 - In MCCS version 3.0, feature x60 (Input Source) is of type Table, not Non-Continuous. Because of this ***getvcp*** incorrectly 
-reads the feature value, and ***setvcp*** fails because it expects a value of type Table as input.  
+reads the feature value, and ***setvcp*** fails because it expects a value of type Table as input.  See https://github.com/rockowitz/ddcutil/issues/162 for related details.
 - Feature value x00, which is not listed in any MCCS specification,
  represents the USB-C connector.
 
 Feature xc0 (Display Usage Time) reports mh=ml=0xff, sh=sl=x00, which is nonsense.
 
+Input source switching can be worked around like this:
 
+```
+$ ddcutil --mccs 2.2 --display 2 setvcp 60 0x0f
+```
+(replace `2` with the display number reported by `ddcutil detect`, and `0x0f` with a value from `ddcutil capabilities`)
 
 ### Phillips BDM3270
 
