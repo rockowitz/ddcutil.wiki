@@ -43,6 +43,11 @@ Sources:
   * x90 = HDMI 1
   * xD0 = DisplayPort
 
+* 27UK500-B, confirmed by [@francis36012](https://github.com/francis36012)
+  * x90 = HDMI 1
+  * x91 = HDMI 2
+  * xD0 = DisplayPort
+
 * 27UN850-WY, confirmed by [@ccrxf](https://github.com/ccrxf)
   * x90 = HDMI 1
   * x91 = HDMI 2
