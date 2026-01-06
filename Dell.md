@@ -201,3 +201,42 @@ Firmware version:        65.1
 Manufacture year:        2017
 
 Fails to set the Unsupported VCP Code bit in the **getvcp** response packet for unsupported features.
+
+<a name="dell_aw3425dw"></a>
+### Dell AW3425DW
+
+Feature 60 is used to control the monitor input
+
+0x0F - Displayport
+0x11 - HDMI 1
+0x12 - HDMI 2
+
+eg. ddcutil setvcp 60 0x0F to set the input source as DisplayPort
+
+Feature E9 is used to control the Picture-in-Picture/Picture-by-Picture modes. 
+
+0x00 - Single input (PiP/PbP mode off)
+0x21 - Top right corner small window
+0x22 - Top right corner larger window
+0x23 and 0x24 - 50-50% split
+0x29 - 25-75% split
+0x2A - 75-25% split
+
+eg. ddcutil setvcp E9 0x24 to set the screen split 50-50%
+
+Feature F0 is used to control the Game pre-set modes (which changes the brightness and contrast levels)
+
+0x0A - Creator (15% Brightness, 75% contrast)
+0x0F - FPS (79%B, 80%C)
+0x10 - MOBA/RTS (75%B, 85%C)
+0x11 - RPG (75%B, 55%C)
+
+There are quite a few more features but I keep getting "verification failed" errors on them.
+
+
+
+
+
+
+
+
