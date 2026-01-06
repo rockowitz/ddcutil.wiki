@@ -207,9 +207,9 @@ Fails to set the Unsupported VCP Code bit in the **getvcp** response packet for 
 
 Feature 60 is used to control the monitor input
 
-0x0F - Displayport
-0x11 - HDMI 1
-0x12 - HDMI 2
+0x0F - Displayport<br>
+0x11 - HDMI 1<br>
+0x12 - HDMI 2<br>
 
 eg. ddcutil setvcp 60 0x0F to set the input source as DisplayPort
 
