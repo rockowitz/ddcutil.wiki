@@ -48,6 +48,11 @@ Sources:
   * x91 = HDMI 2
   * xD0 = DisplayPort
 
+* 27UL550-W, confirmed by [@titou10titou10](https://github.com/titou10titou10)
+  * x90 = HDMI 1
+  * x91 = HDMI 2
+  * xD0 = DisplayPort
+
 * 27UN850-WY, confirmed by [@ccrxf](https://github.com/ccrxf)
   * x90 = HDMI 1
   * x91 = HDMI 2
@@ -96,6 +101,11 @@ Sources:
   * xd0 = DP1
 
 * 34WN80C-B, confirmed by [@nicklan](https://github.com/nicklan)
+
+* 40U990A-W, confirmed by [@titou10titou10](https://github.com/titou10titou10)
+  * x90 = HDMI 1
+  * x91 = HDMI 2
+  * xD0 = DisplayPort
 
 * 40WP95C-W, confirmed by [@fblaese](https://github.com/fblaese)
   * x90 = HDMI 1
