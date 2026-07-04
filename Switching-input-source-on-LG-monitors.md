@@ -77,6 +77,11 @@ Sources:
   * xC0 = Display Port (no DP2 on this model)
   * xE0 = USB-C
 
+* 29WN600, confirmed by [@iamSlightlyWind](https://github.com/iamSlightlyWind)
+  * x90 = HDMI 1
+  * x91 = HDMI 2
+  * xD0 = DisplayPort
+
 * 32GP750-B, confirmed by [@chris-pcguy](https://github.com/chris-pcguy)
   * x90 = HDMI1
   * x91 = HDMI2
@@ -102,6 +107,12 @@ Sources:
 
 * 34WN80C-B, confirmed by [@nicklan](https://github.com/nicklan)
 
+* 38BR85QC, confirmed by [@uqs](https://github.com/uqs)
+  * x90 = HDMI1
+  * x91 = HDMI2
+  * xd0 = DP1
+  * xd1 = USB-C
+
 * 40U990A-W, confirmed by [@titou10titou10](https://github.com/titou10titou10)
   * x90 = HDMI 1
   * x91 = HDMI 2
@@ -112,11 +123,6 @@ Sources:
   * x91 = HDMI 2
   * xD0 = DisplayPort
   * xD1 = USB Type C / Thunderbolt
-
-* 29WN600, confirmed by [@iamSlightlyWind](https://github.com/iamSlightlyWind)
-  * x90 = HDMI 1
-  * x91 = HDMI 2
-  * xD0 = DisplayPort
 
 * 43UN700-B, [@benjamingwynn](https://github.com/benjamingwynn) was not able to confirm 
 
