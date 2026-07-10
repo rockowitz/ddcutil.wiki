@@ -67,6 +67,10 @@ Sources:
   * xD0 = DisplayPort
   * xD1 = USB Type C (DisplayPort alt-mode)
 
+* 27UP85NP-W, confirmed by [edror12](https://github.com/edror12)
+  * xD0 = DisplayPort (DisplayPort alt-mode)
+  * xD1 = USB Type C (DisplayPort alt-mode)
+
 * 27US500-W, confirmed by [@Fidelxyz](https://github.com/fidelxyz)
   * x90 = HDMI 1
   * x91 = HDMI 2
