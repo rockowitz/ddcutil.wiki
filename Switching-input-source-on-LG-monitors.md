@@ -86,6 +86,11 @@ Sources:
   * x91 = HDMI 2
   * xD0 = DisplayPort
 
+* 29U531A, confirmed by [@tinkererkzy](https://github.com/tinkererkzy)
+  * x90 = HDMI
+  * xD0 = DP
+  * xD1 = USB-C
+
 * 32GP750-B, confirmed by [@chris-pcguy](https://github.com/chris-pcguy)
   * x90 = HDMI1
   * x91 = HDMI2
