@@ -142,3 +142,7 @@ Sources:
   * x91 = HDMI 2
   * xD0 = DisplayPort
   * xD1 = USB Type C / Thunderbolt
+
+* 29WL500-B, confirmed by [@penaz91](https://github.com/penaz91)
+  * x90 = HDMI1
+  * x91 = HDMI2
