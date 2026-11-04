@@ -142,6 +142,7 @@ Sources:
   * x91 = HDMI 2
   * xD0 = DisplayPort
   * xD1 = USB Type C / Thunderbolt
+  ** PBP Commands use address 0x50 not the 0x51 used for input switching (@MGRuiz 4NOV26)
 
 * 29WL500-B, confirmed by [@penaz91](https://github.com/penaz91)
   * x90 = HDMI1
