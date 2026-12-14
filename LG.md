@@ -168,3 +168,47 @@ When responding to a Get VCP Feature request, the monitor never sets sets the Re
 Instead, it always reports No Error.  
 For unsupported VCP codes, all bytes in the response (MH, ML, SH, SL) are set to x00.
 
+### LG 49U950A-W
+Advertised as '49" LG UltraWide Dual QHD (5.120 x 1.440) Curved Nano-IPS-Display PC Monitor'.
+
+It has different product codes depending on what input is used:
+- HDMI: 0x785C (30812)
+- DisplayPort: 0x785D (30813)
+- USB-C: 0x785E (30814)
+
+```
+Mfg id:               GSM - LG Electronics
+Model:                LG ULTRAWIDE
+Product code:         30813  (0x785d)
+Serial number:        [present]
+Binary serial number: [present]
+Manufacture year:     2026,  Week: 8
+VCP version:         2.1
+```
+
+It is possible to control most of the settings with ddcutil:
+- Adaptive sync
+- Color temperature preset
+- Gamma preset
+- OSD lock
+- PBP/PIP - Picture-By-Picture and Picture-In-Picture
+- Picture mode
+
+PBP: Only some of the values can be set: Fullscreen, 66/33 and 50/50. 33/66 and PiP can't be set via DDC.
+```
+# Fullscreen
+ddcutil setvcp 0xD7 1
+
+# PBP 66/33
+ddcutil setvcp 0xD7 3
+
+# PBP 50/50
+ddcutil setvcp 0xD7 5
+```
+
+I've documented all my findings at https://cweiske.de/protocols/lg-49U950A-W.htm
+
+[UDF .mccs](https://www.ddcutil.com/udf/) files:
+- [GSM-LG_ULTRAWIDE-30812.mccs.txt](https://github.com/user-attachments/files/36309368/GSM-LG_ULTRAWIDE-30812.mccs.txt)
+- [GSM-LG_ULTRAWIDE-30813.mccs.txt](https://github.com/user-attachments/files/36309369/GSM-LG_ULTRAWIDE-30813.mccs.txt)
+- [GSM-LG_ULTRAWIDE-30814.mccs.txt](https://github.com/user-attachments/files/36309371/GSM-LG_ULTRAWIDE-30814.mccs.txt)
